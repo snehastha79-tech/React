@@ -1,0 +1,85 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  padding: 16px 24px;
+  background-color: #f57224;
+  color: white;
+}
+
+.navbar input {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  width: 250px;
+}
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  
+  background-color: #f85606;
+  padding: 0.75rem 2rem;
+  color: white;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Left Section: Logo */
+.navbar-left .logo {
+  height: 40px;
+}
+
+/* Center Section: Search Bar */
+.navbar-center {
+  display: flex;
+  flex: 1;
+  max-width: 600px;
+  margin: 0 2rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 1rem;
+}
+
+.search-btn {
+  padding: 0.6rem 1rem;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #222;
+}
+
+/* Right Section: Links and Cart */
+.navbar-right {
+  display: flex;
+  /* align-items: center; */
+  gap: 1rem;
+}
+
+.navbar-right a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-right a:hover {
+  color: #ffd;
+}
+
+.cart-icon {
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
